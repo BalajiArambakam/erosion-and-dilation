@@ -64,7 +64,7 @@ import matplotlib.pyplot as plt
 image = np.zeros((500, 500, 3), dtype=np.uint8)
 
 font = cv2.FONT_HERSHEY_SIMPLEX
-cv2.putText(image, 'Hello World', (100, 250), font, 1, (255, 255, 255), 2, cv2.LINE_AA)
+cv2.putText(image, 'Balaji Arambakam', (100, 250), font, 1, (255, 255, 255), 2, cv2.LINE_AA)
 
 plt.imshow(cv2.cvtColor(image, cv2.COLOR_BGR2RGB))
 plt.title("Input Image with Text")
@@ -87,19 +87,17 @@ plt.axis('off')
 
 
 ## Output
-<img width="389" height="410" alt="3f2c01a5-971d-413a-8d0d-7c15059729f9" src="https://github.com/user-attachments/assets/e232d5f7-7135-4dbb-81c9-dd98a07181f4" /><br>
-<img width="389" height="410" alt="5b30f3d2-f9d1-493b-910d-fb7f417d77f8" src="https://github.com/user-attachments/assets/0832f1c4-dbb1-4e87-ac96-549a1498da2a" /><br>
-
-
 
 ### Original Image
-<img width="389" height="410" alt="699d625a-a771-4f5d-8a33-86142303f220" src="https://github.com/user-attachments/assets/dbcb8bdd-d34d-4cd2-a43d-3bfc86dae6e4" /><br>
+<img width="389" height="410" alt="41623e34-b33e-4028-8d85-75debc6fb910" src="https://github.com/user-attachments/assets/ad887a06-d8a3-437b-a0e1-277c7b02b8db" /><br>
+
 
 
 - A text image containing characters is displayed.
 - The image serves as the input for morphological processing.
 
 ### Erosion
+<img width="389" height="410" alt="f5e7002d-04d0-4b1f-a773-12e31bb9c037" src="https://github.com/user-attachments/assets/58f31cba-2f0c-4244-99ec-bd102adb1a8b" /><br>
 
 - Original image is displayed.
 - Eroded image is displayed.
@@ -107,7 +105,8 @@ plt.axis('off')
 - Object boundaries shrink inward.
 
 ### Dilation
-
+<img width="389" height="410" alt="07edf917-8c5d-4665-b17c-918ae105697b" src="https://github.com/user-attachments/assets/87785877-6177-4fee-940d-83bff0f78853" />
+<br>
 - Original image is displayed.
 - Dilated image is displayed.
 - The thickness of the characters increases.
